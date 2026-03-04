@@ -69,8 +69,8 @@ To specialize in Offshore Energy Systems + Operational Technology (OT) Security 
 
 📫 Connect With Me
 
-LinkedIn: (Add your LinkedIn link here)
+LinkedIn: www.linkedin.com/in/ginikachukwu-ugwumba-8b6188379
 
-Email: (Add professional email here)
+Email: MorphicalCloud9@gmail.com
 
 ⚡ Engineering the Future Through Intelligent & Secure Systems
