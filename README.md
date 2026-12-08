@@ -1,76 +1,154 @@
-## Hi there 👋
+# 👋 Hi, I'm Benedict Ugwumba
 
-🚀 Benedict Ugwumba
-Electrical/Electronics Engineer in Training | Automation & Smart Grid Systems | Industrial Cybersecurity | Sustainable Energy & Digital Engineering
-👨‍💻 About Me
+### Electrical & Electronics Engineering Student | Aspiring Controls & Industrial Automation Engineer
 
-I am an Electrical/Electronics Engineering student passionate about building intelligent, secure, and sustainable engineering systems.
+\<p align="left">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00AEEF&width=650&lines=Building+Intelligent+Engineering+Systems;Exploring+Industrial+Automation;Learning+Embedded+Systems+%26+Control+Engineering;Passionate+About+Robotics+%26+Mechatronics](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=00AEEF\&width=650\&lines=Building+Intelligent+Engineering+Systems;Exploring+Industrial+Automation;Learning+Embedded+Systems+%26+Control+Engineering;Passionate+About+Robotics+%26+Mechatronics)" /> \</p>
 
-My interests lie at the intersection of:
+---
 
-⚡ Smart Grid & Power Systems
+## 🚀 About Me
 
-🤖 Automation & Embedded Systems
+I am an Electrical and Electronics Engineering student at Covenant University, Nigeria, passionate about designing, developing, and implementing intelligent engineering systems.
 
-🔐 Industrial Cybersecurity (OT Security)
+My primary career goal is to become a **Controls & Industrial Automation Engineer**, specializing in the integration of control systems, instrumentation, embedded technologies, and robotics to solve real-world engineering problems.
 
-🌍 Sustainable & Digital Engineering
+I am continuously developing my technical skills through hands-on projects, engineering software, professional certifications, and independent learning.
 
-I am actively building projects in embedded systems and automation while preparing for global engineering opportunities in Nigeria and Germany.
+### 🎯 Engineering Interests
 
-🛠️ Technical Skills
-👨‍💻 Programming
+- ⚙️ Control Systems & Industrial Automation
+- 🎛️ Instrumentation & Process Control
+- 🤖 Robotics & Mechatronics
+- 🔌 Embedded Systems & Microcontrollers
+- 🏭 PLC, SCADA, HMI & Industrial Control Systems
+- 🔐 Industrial Cybersecurity & OT Security
 
+---
 
+## 🛠️ Technical Skills
 
+### Programming & Development
 
-🔐 Cybersecurity & Networking
+- C
+- C++
+- Python
+- Embedded C/C++
 
+### Engineering & Design Software
 
+- MATLAB & Simulink
+- Proteus
+- KiCad
+- LTspice
+- Autodesk Fusion 360
 
+### Automation & Control Engineering
 
-⚡ Engineering Tools
+- Arduino Development
+- PLC Programming (Learning)
+- CODESYS
+- Industrial Automation Fundamentals
+- Control Systems Fundamentals
 
+### Cybersecurity & Networking
 
+- Microsoft Security Fundamentals
+- Networking Fundamentals
+- Cloud Security Fundamentals
+- Operational Technology (OT) Security
 
+*Skills and tools listed here represent a combination of current experience and areas of active learning.*
 
-📜 Certifications
+---
 
-Cisco – Introduction to IoT and Digital Transformation
+## 🔬 Engineering Projects
 
-Cisco – Computer Hardware Basics
+I believe in learning engineering by building practical solutions.
 
-Cisco – Networking Basics
+| Project                      | Description                                    | Technologies |
+| ---------------------------- | ---------------------------------------------- | ------------ |
+| Arduino LED Control System   | Digital output control and LED programming     | Arduino, C++ |
+| Push Button Control System   | Digital input and output interaction           | Arduino, C++ |
+| Arduino Traffic Light System | Traffic signal sequencing and timing logic     | Arduino, C++ |
+| Python Calculator            | Basic arithmetic operations and error handling | Python       |
+| Number Guessing Game         | Interactive number guessing application        | Python       |
 
-🔬 Projects
-🚦 Arduino Smart Traffic Light System
+More projects are being developed as I progress towards advanced automation, instrumentation, and robotics engineering.
 
-An embedded systems project simulating a smart traffic control system using Arduino and C++.
-Focus: Automation logic, timing systems, hardware integration.
+**Explore my repositories:** [GitHub Projects](https://github.com/benedict-eee?tab=repositories)
 
-(More projects coming soon…)
+---
 
-📊 GitHub Stats
+## 📜 Certifications & Professional Development
 
-🌍 Career Focus
+- Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)
+- Cisco: Computer Hardware Basics
+- Cisco: Operating System Basics
+- Cisco: Networking Basics
+- Cisco: Introduction to IoT and Digital Transformation
 
-🎯 Seeking:
+I am continuously pursuing additional certifications in engineering, automation, networking, and cybersecurity.
 
-Engineering Internships (Nigeria & Germany)
+---
 
-Industrial Automation Roles
+## 📚 Currently Learning
 
-Smart Grid & Energy Systems Projects
+- C and Embedded C++ Programming
+- Arduino Microcontroller Development
+- PLC Programming and Industrial Automation
+- MATLAB & Simulink
+- Control Systems Engineering
+- Instrumentation and Measurement Systems
+- Robotics and Mechatronics
 
-Remote Tech & Cybersecurity Opportunities
+---
 
-Long-term vision:
-To specialize in Offshore Energy Systems + Operational Technology (OT) Security and contribute to secure, intelligent power infrastructure globally.
+## 🌍 Career Goals
 
-📫 Connect With Me
+My long-term objective is to contribute to the development of intelligent, automated, and efficient industrial systems.
 
-LinkedIn: www.linkedin.com/in/ginikachukwu-ugwumba-8b6188379
+I am particularly interested in opportunities within:
 
+- Industrial Automation and Manufacturing
+- Oil, Gas and Energy Industries
+- Robotics and Intelligent Machines
+- Process Control and Instrumentation
+- Industrial Digitalization
+- International Engineering and Research
+
+I also aspire to gain international engineering experience, particularly in Germany, and contribute to innovative engineering projects across the global industry.
+
+---
+
+## 🤝 Let's Connect
+
+I'm open to connecting with engineering students, professionals, researchers, mentors, and organizations interested in automation, robotics, instrumentation, and emerging technologies.
+
+- **GitHub:** [@benedict-eee](https://github.com/benedict-eee)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ginikachukwu-ugwumba-8b6188379/)
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=benedict-eee&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=benedict-eee\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=benedict-eee&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=benedict-eee\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=benedict-eee&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=benedict-eee\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \*\*⚙️ Engineering Intelligent Systems. Automating the Future.\*\*
+\</p>
+
+\<p align="center">
+&#x20; \*"Great engineering begins with curiosity, grows through experimentation, and makes an impact through innovation."\*
+\</p>
 Email: MorphicalCloud9@gmail.com
 
 ⚡ Engineering the Future Through Intelligent & Secure Systems
