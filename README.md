@@ -2,7 +2,6 @@
 
 ### Electrical & Electronics Engineering Student | Aspiring Controls & Industrial Automation Engineer
 
-\<p align="left">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00AEEF&width=650&lines=Building+Intelligent+Engineering+Systems;Exploring+Industrial+Automation;Learning+Embedded+Systems+%26+Control+Engineering;Passionate+About+Robotics+%26+Mechatronics](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=00AEEF\&width=650\&lines=Building+Intelligent+Engineering+Systems;Exploring+Industrial+Automation;Learning+Embedded+Systems+%26+Control+Engineering;Passionate+About+Robotics+%26+Mechatronics)" /> \</p>
 
 ---
 
@@ -126,29 +125,6 @@ I'm open to connecting with engineering students, professionals, researchers, me
 
 - **GitHub:** [@benedict-eee](https://github.com/benedict-eee)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ginikachukwu-ugwumba-8b6188379/)
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=benedict-eee&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=benedict-eee\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=benedict-eee&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=benedict-eee\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=benedict-eee&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=benedict-eee\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
----
-
-\<p align="center">
-&#x20; \*\*⚙️ Engineering Intelligent Systems. Automating the Future.\*\*
-\</p>
-
-\<p align="center">
-&#x20; \*"Great engineering begins with curiosity, grows through experimentation, and makes an impact through innovation."\*
-\</p>
-Email: MorphicalCloud9@gmail.com
+- **Email: MorphicalCloud9@gmail.com
 
 ⚡ Engineering the Future Through Intelligent & Secure Systems
