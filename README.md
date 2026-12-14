@@ -1,130 +1,77 @@
-# 👋 Hi, I'm Benedict Ugwumba
+<h1 align="center">Hi, I'm Benedict Ugwumba 👋</h1>
+<h3 align="center">Electrical & Electronics Engineering Student → Controls & Industrial Automation Engineer</h3>
+
+<p align="center">
+  Covenant University, Nigeria · Building toward PLC/SCADA, control systems, and robotics
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ginikachukwu-ugwumba-8b6188379/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white"></a>
+  <a href="mailto:MorphicalCloud9@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white"></a>
+  <img src="https://img.shields.io/github/followers/benedict-eee?style=social">
+</p>
+
+---
+
+## 🚀 About Me
+I'm an EEE student focused on **control systems and industrial automation**: making machines and processes behave reliably, safely, and efficiently. I learn by building: simulating in MATLAB/Simulink, prototyping on Arduino, and moving toward PLC programming and industrial networks.
+
+**Right now I'm working on:**
+- 🔧 PLC programming with CODESYS (ladder logic, function block diagram, structured text)
+- 📈 PID control design and simulation in MATLAB & Simulink
+- 🔌 Embedded C/C++ on microcontrollers
+
+**Where I'm headed:** industrial automation, process control & instrumentation, energy, and robotics, with the goal of gaining international experience in Germany.
+
+---
+
+## 🛠️ Skills
+
+| Area | Tools |
+|---|---|
+| **Programming** | C · C++ · Embedded C/C++ · Python |
+| **Simulation & Design** | MATLAB & Simulink · Proteus · LTspice · KiCad · Fusion 360 |
+| **Hardware** | Arduino · Sensors & actuators · Digital I/O |
+| **Automation** *(learning)* | CODESYS · PLC programming · SCADA/HMI concepts |
+| **Security & Networking** | Networking basics · Microsoft SC-900 · OT/ICS security fundamentals |
+
+![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?logo=mathworks&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?logo=kicad&logoColor=white)
+
+---
+
+## 🔬 Featured Projects
+
+| Project | What it demonstrates | Stack |
+|---|---|---|
+| [**Arduino Traffic Light Controller**](LINK) | State sequencing, timing logic | Arduino · C++ |
+| [**Push-Button Control System**](LINK) | Digital input handling, debouncing | Arduino · C++ |
+| [**LED Control System**](LINK) | Digital output control | Arduino · C++ |
+| [**Python Calculator**](LINK) | Input validation, error handling | Python |
+
+🚧 **In progress:** PID temperature controller · CODESYS conveyor-sorting simulation · Simulink DC motor speed control
+
+➡️ [See all repositories](https://github.com/benedict-eee?tab=repositories)
+
+---
+
+## 📜 Certifications
+- Microsoft Certified: Security, Compliance, and Identity Fundamentals (**SC-900**)
+- Cisco: Networking Basics · Operating System Basics · Computer Hardware Basics · Intro to IoT & Digital Transformation
+
+---
+
+## 🤝 Let's Connect
+I'm happy to connect with engineers, mentors, and students in automation, robotics, and instrumentation, and I'm open to internships and projects.
+
+<p align="center"><i>Engineering the future through intelligent and secure systems.</i></p># 👋 Hi, I'm Benedict Ugwumba
 
 ### Electrical & Electronics Engineering Student | Aspiring Controls & Industrial Automation Engineer
 
 
 ---
 
-## 🚀 About Me
-
-I am an Electrical and Electronics Engineering student at Covenant University, Nigeria, passionate about designing, developing, and implementing intelligent engineering systems.
-
-My primary career goal is to become a **Controls & Industrial Automation Engineer**, specializing in the integration of control systems, instrumentation, embedded technologies, and robotics to solve real-world engineering problems.
-
-I am continuously developing my technical skills through hands-on projects, engineering software, professional certifications, and independent learning.
-
-### 🎯 Engineering Interests
-
-- ⚙️ Control Systems & Industrial Automation
-- 🎛️ Instrumentation & Process Control
-- 🤖 Robotics & Mechatronics
-- 🔌 Embedded Systems & Microcontrollers
-- 🏭 PLC, SCADA, HMI & Industrial Control Systems
-- 🔐 Industrial Cybersecurity & OT Security
-
----
-
-## 🛠️ Technical Skills
-
-### Programming & Development
-
-- C
-- C++
-- Python
-- Embedded C/C++
-
-### Engineering & Design Software
-
-- MATLAB & Simulink
-- Proteus
-- KiCad
-- LTspice
-- Autodesk Fusion 360
-
-### Automation & Control Engineering
-
-- Arduino Development
-- PLC Programming (Learning)
-- CODESYS
-- Industrial Automation Fundamentals
-- Control Systems Fundamentals
-
-### Cybersecurity & Networking
-
-- Microsoft Security Fundamentals
-- Networking Fundamentals
-- Cloud Security Fundamentals
-- Operational Technology (OT) Security
-
-*Skills and tools listed here represent a combination of current experience and areas of active learning.*
-
----
-
-## 🔬 Engineering Projects
-
-I believe in learning engineering by building practical solutions.
-
-| Project                      | Description                                    | Technologies |
-| ---------------------------- | ---------------------------------------------- | ------------ |
-| Arduino LED Control System   | Digital output control and LED programming     | Arduino, C++ |
-| Push Button Control System   | Digital input and output interaction           | Arduino, C++ |
-| Arduino Traffic Light System | Traffic signal sequencing and timing logic     | Arduino, C++ |
-| Python Calculator            | Basic arithmetic operations and error handling | Python       |
-| Number Guessing Game         | Interactive number guessing application        | Python       |
-
-More projects are being developed as I progress towards advanced automation, instrumentation, and robotics engineering.
-
-**Explore my repositories:** [GitHub Projects](https://github.com/benedict-eee?tab=repositories)
-
----
-
-## 📜 Certifications & Professional Development
-
-- Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)
-- Cisco: Computer Hardware Basics
-- Cisco: Operating System Basics
-- Cisco: Networking Basics
-- Cisco: Introduction to IoT and Digital Transformation
-
-I am continuously pursuing additional certifications in engineering, automation, networking, and cybersecurity.
-
----
-
-## 📚 Currently Learning
-
-- C and Embedded C++ Programming
-- Arduino Microcontroller Development
-- PLC Programming and Industrial Automation
-- MATLAB & Simulink
-- Control Systems Engineering
-- Instrumentation and Measurement Systems
-- Robotics and Mechatronics
-
----
-
-## 🌍 Career Goals
-
-My long-term objective is to contribute to the development of intelligent, automated, and efficient industrial systems.
-
-I am particularly interested in opportunities within:
-
-- Industrial Automation and Manufacturing
-- Oil, Gas and Energy Industries
-- Robotics and Intelligent Machines
-- Process Control and Instrumentation
-- Industrial Digitalization
-- International Engineering and Research
-
-I also aspire to gain international engineering experience, particularly in Germany, and contribute to innovative engineering projects across the global industry.
-
----
-
-## 🤝 Let's Connect
-
-I'm open to connecting with engineering students, professionals, researchers, mentors, and organizations interested in automation, robotics, instrumentation, and emerging technologies.
-
-- **GitHub:** [@benedict-eee](https://github.com/benedict-eee)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ginikachukwu-ugwumba-8b6188379/)
-- **Email: MorphicalCloud9@gmail.com
-
-⚡ Engineering the Future Through Intelligent & Secure Systems
