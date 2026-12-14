@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Benedict Ugwumba 👋</h1>
+<h1 align="center">Hi, I'm Ginikachukwu Nwabueze Benedict Ugwumba 👋</h1>
 <h3 align="center">Electrical & Electronics Engineering Student → Controls & Industrial Automation Engineer</h3>
 
 <p align="center">
