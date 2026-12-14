@@ -68,4 +68,4 @@ I'm an EEE student focused on **control systems and industrial automation**: mak
 ## 🤝 Let's Connect
 I'm happy to connect with engineers, mentors, and students in automation, robotics, and instrumentation, and I'm open to internships and projects.
 
-<p align="center"><i>Engineering the future through intelligent and secure systems.</i></p># 
+<p align="center"><i>Engineering the future through intelligent and secure systems.</i></p>
